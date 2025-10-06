@@ -141,7 +141,7 @@ plt.show()
 
 # -------------------------------
 # Step 10: Sample Predictions
-# -------------------------------
+# -----------------------------
 sample = X_test.head(10).copy()
 sample_preds = rf.predict(sample)
 sample['Predicted_Attrition'] = np.where(sample_preds==1, 'Yes', 'No')
